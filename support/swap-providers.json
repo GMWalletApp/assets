@@ -8397,6 +8397,12 @@
       "url": ""
     },
     {
+      "id": "lotusdex-v3",
+      "name": "LotusDex V3",
+      "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/lotusdex-v3/logo.webp",
+      "url": ""
+    },
+    {
       "id": "lovely-swap",
       "name": "Lovely Swap",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/lovely-swap/logo.webp",
