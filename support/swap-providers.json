@@ -231,6 +231,12 @@
       "url": ""
     },
     {
+      "id": "achswap",
+      "name": "Achswap",
+      "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/achswap/logo.webp",
+      "url": ""
+    },
+    {
       "id": "across",
       "name": "Across",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/across/logo.webp",
@@ -6066,6 +6072,12 @@
       "id": "hadouken-amm",
       "name": "Hadouken AMM",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/hadouken-amm/logo.webp",
+      "url": ""
+    },
+    {
+      "id": "hadronfi",
+      "name": "HadronFi",
+      "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/hadronfi/logo.webp",
       "url": ""
     },
     {
@@ -14647,6 +14659,12 @@
       "name": "Terraswap",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/terraswap/logo.webp",
       "url": "https://terraswap.io"
+    },
+    {
+      "id": "tessel",
+      "name": "Tessel",
+      "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/tessel/logo.webp",
+      "url": ""
     },
     {
       "id": "tessera-v",
