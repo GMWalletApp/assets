@@ -33867,49 +33867,6 @@
     },
     {
       "kind": "token",
-      "chain": "ethereum",
-      "hot": false,
-      "is_top": false,
-      "address": "0x3231Cb76718CDeF2155FC47b5286d82e6eDA273f",
-      "assetId": "c60_t0x3231Cb76718CDeF2155FC47b5286d82e6eDA273f",
-      "type": "ERC20",
-      "name": "Monerium EUR emoney",
-      "symbol": "EURe",
-      "decimals": 18,
-      "status": "active",
-      "logoURI": "https://cdn.jsdelivr.net/gh/trustwallet/assets@master/blockchains/ethereum/assets/0x3231Cb76718CDeF2155FC47b5286d82e6eDA273f/logo.png",
-      "logoExists": true,
-      "rank": 753,
-      "receive_list": true,
-      "market": {
-        "source": "coingecko",
-        "coingeckoId": "monerium-eur-money",
-        "marketCapRank": 753,
-        "marketCap": 24959672,
-        "totalVolume": 267647,
-        "currentPrice": 1.12,
-        "lastUpdated": "2026-10-21T09:31:46.000Z"
-      },
-      "tags": [
-        "stablecoin"
-      ],
-      "links": [
-        {
-          "name": "x",
-          "url": "https://x.com/monerium"
-        },
-        {
-          "name": "telegram",
-          "url": "https://t.me/+o89F3aj9PsUzMDQ0"
-        },
-        {
-          "name": "coinmarketcap",
-          "url": "https://coinmarketcap.com/currencies/monerium/"
-        }
-      ]
-    },
-    {
-      "kind": "token",
       "chain": "solana",
       "hot": false,
       "is_top": false,
@@ -113864,21 +113821,6 @@
       "chain": "ethereum",
       "hot": false,
       "is_top": false,
-      "address": "0x861d899E74eC0e84fa8A15Ba58088Bb3BACcb6FA",
-      "assetId": "c60_t0x861d899E74eC0e84fa8A15Ba58088Bb3BACcb6FA",
-      "type": "ERC20",
-      "name": "Tether DeFi (USDD)",
-      "symbol": "USDD",
-      "decimals": 10,
-      "status": "active",
-      "logoURI": "https://cdn.jsdelivr.net/gh/trustwallet/assets@master/blockchains/ethereum/assets/0x861d899E74eC0e84fa8A15Ba58088Bb3BACcb6FA/logo.png",
-      "logoExists": true
-    },
-    {
-      "kind": "token",
-      "chain": "ethereum",
-      "hot": false,
-      "is_top": false,
       "address": "0x3D7975EcCFc61a2102b08925CbBa0a4D4dBB6555",
       "assetId": "c60_t0x3D7975EcCFc61a2102b08925CbBa0a4D4dBB6555",
       "type": "ERC20",
@@ -114086,24 +114028,6 @@
       "status": "active",
       "logoURI": "https://cdn.jsdelivr.net/gh/trustwallet/assets@master/blockchains/ethereum/assets/0x4954Db6391F4feB5468b6B943D4935353596aEC9/logo.png",
       "logoExists": true
-    },
-    {
-      "kind": "token",
-      "chain": "ethereum",
-      "hot": false,
-      "is_top": false,
-      "address": "0xA4Bdb11dc0a2bEC88d24A3aa1E6Bb17201112eBe",
-      "assetId": "c60_t0xA4Bdb11dc0a2bEC88d24A3aa1E6Bb17201112eBe",
-      "type": "ERC20",
-      "name": "StableUSD",
-      "symbol": "USDS",
-      "decimals": 6,
-      "status": "active",
-      "logoURI": "https://cdn.jsdelivr.net/gh/trustwallet/assets@master/blockchains/ethereum/assets/0xA4Bdb11dc0a2bEC88d24A3aa1E6Bb17201112eBe/logo.png",
-      "logoExists": true,
-      "tags": [
-        "stablecoin"
-      ]
     },
     {
       "kind": "token",
@@ -226048,35 +225972,6 @@
       "logoExists": true,
       "tags": [
         "wrapped"
-      ]
-    },
-    {
-      "kind": "token",
-      "chain": "smartchain",
-      "hot": false,
-      "is_top": false,
-      "address": "0x392004BEe213F1FF580C867359C246924f21E6Ad",
-      "assetId": "c20000714_t0x392004BEe213F1FF580C867359C246924f21E6Ad",
-      "type": "BEP20",
-      "name": "Decentralized USD",
-      "symbol": "USDD",
-      "decimals": 18,
-      "status": "active",
-      "logoURI": "https://cdn.jsdelivr.net/gh/trustwallet/assets@master/blockchains/smartchain/assets/0x392004BEe213F1FF580C867359C246924f21E6Ad/logo.png",
-      "logoExists": true,
-      "receive_list": true,
-      "tags": [
-        "stablecoin"
-      ],
-      "links": [
-        {
-          "name": "x",
-          "url": "https://x.com/usddio"
-        },
-        {
-          "name": "whitepaper",
-          "url": "https://usdd.io/USDD-en.pdf"
-        }
       ]
     },
     {
