@@ -4,6 +4,9 @@
     "1inch-wallet": {
       "walletConnectId": "c286eebc742a537cd1d6818363e9dc53b21759a1e8e5d9b263d0c03ec7703576"
     },
+    "1shot": {
+      "walletConnectId": "5fdd9de2547f1c61c182111f753e7b79723701b05b0abfcef9cbf736962a178a"
+    },
     "37x": {
       "walletConnectId": "0a418f1b991744b9e77ed957b8f809e11d19201d49a2a476816c13a22420ec4c"
     },
@@ -628,6 +631,9 @@
     },
     "filwallet": {
       "walletConnectId": "f2dca938b70ea7965ffbc3ef49f3e21701d1fc4f1c543d4b05801c126416466b"
+    },
+    "finance-district-agent-wallet": {
+      "walletConnectId": "6debef993a8176dfca419347cb07180a7c9636df7bcfd096a7170a398e1acacc"
     },
     "finoaconnect": {
       "walletConnectId": "216a8a921c2ed28808a5e3be6704fa106154957911d8bf3ae1e08be1488fc2b6"

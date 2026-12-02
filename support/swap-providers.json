@@ -2016,7 +2016,7 @@
       "id": "blasterswap-v3",
       "name": "Blasterswap V3",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/blasterswap-v3/logo.webp",
-      "url": "https://blasterswap.com"
+      "url": ""
     },
     {
       "id": "blaze-swap",
@@ -5436,6 +5436,12 @@
       "id": "frogswap-amm",
       "name": "Frogswap AMM",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/frogswap-amm/logo.webp",
+      "url": ""
+    },
+    {
+      "id": "frontier-finance",
+      "name": "Frontier Finance",
+      "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/frontier-finance/logo.webp",
       "url": ""
     },
     {
@@ -9865,6 +9871,18 @@
       "name": "Nostra Pools",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/nostra-pools/logo.webp",
       "url": "https://app.nostra.finance/pools"
+    },
+    {
+      "id": "novap2p-bridge-aggregator",
+      "name": "NovaP2P Bridge Aggregator",
+      "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/novap2p-bridge-aggregator/logo.webp",
+      "url": ""
+    },
+    {
+      "id": "novap2p-dex-aggregator",
+      "name": "NovaP2P DEX Aggregator",
+      "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/novap2p-dex-aggregator/logo.webp",
+      "url": ""
     },
     {
       "id": "novaswap-crosschain",
@@ -14661,12 +14679,6 @@
       "url": "https://terraswap.io"
     },
     {
-      "id": "tessel",
-      "name": "Tessel",
-      "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/tessel/logo.webp",
-      "url": ""
-    },
-    {
       "id": "tessera-v",
       "name": "Tessera V",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/tessera-v/logo.webp",
@@ -16188,7 +16200,7 @@
       "id": "wrapped",
       "name": "Wrapped",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/wrapped/logo.webp",
-      "url": "https://wrapped.com"
+      "url": ""
     },
     {
       "id": "wrapped-bnb",

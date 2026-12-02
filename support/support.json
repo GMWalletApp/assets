@@ -214,6 +214,11 @@
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/wallets/1inch-wallet/logo.png"
     },
     {
+      "id": "1shot",
+      "name": "1Shot",
+      "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/wallets/1shot/logo.png"
+    },
+    {
       "id": "37x",
       "name": "37x",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/wallets/37x/logo.png"
@@ -1242,6 +1247,11 @@
       "id": "filwallet",
       "name": "FILWallet",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/wallets/filwallet/logo.png"
+    },
+    {
+      "id": "finance-district-agent-wallet",
+      "name": "Finance District Agent Wallet",
+      "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/wallets/finance-district-agent-wallet/logo.png"
     },
     {
       "id": "finoaconnect",
