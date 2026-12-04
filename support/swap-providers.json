@@ -4365,12 +4365,6 @@
       "url": "https://dgswap.io"
     },
     {
-      "id": "dreamdex-spot",
-      "name": "dreamDEX Spot",
-      "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/dreamdex-spot/logo.webp",
-      "url": "https://dreamdex.io"
-    },
-    {
       "id": "drift-amm",
       "name": "Drift AMM",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/drift-amm/logo.webp",
@@ -13141,6 +13135,12 @@
       "name": "Somnia Exchange",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/somnia-exchange/logo.webp",
       "url": "https://somnia.exchange/"
+    },
+    {
+      "id": "somniax-spot",
+      "name": "SomniaX Spot",
+      "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/somniax-spot/logo.webp",
+      "url": "https://www.somniax.io"
     },
     {
       "id": "sonefi-amm",
