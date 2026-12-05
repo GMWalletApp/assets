@@ -3243,6 +3243,12 @@
       "url": "https://www.cometh.io/"
     },
     {
+      "id": "comfy-dex",
+      "name": "Comfy DEX",
+      "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/comfy-dex/logo.webp",
+      "url": ""
+    },
+    {
       "id": "comfyswap",
       "name": "ComfySwap",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/comfyswap/logo.webp",
@@ -11757,6 +11763,12 @@
       "url": "https://raydium.io"
     },
     {
+      "id": "raydium-pool-creation",
+      "name": "Raydium Pool Creation",
+      "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/raydium-pool-creation/logo.webp",
+      "url": "https://raydium.io"
+    },
+    {
       "id": "rayls-swap",
       "name": "Rayls Swap",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/rayls-swap/logo.webp",
@@ -12853,6 +12865,12 @@
       "name": "Skydrome",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/skydrome/logo.webp",
       "url": "https://skydrome.finance/"
+    },
+    {
+      "id": "skylink",
+      "name": "SkyLink",
+      "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/skylink/logo.webp",
+      "url": "https://app.sky.money/"
     },
     {
       "id": "slingshot",
