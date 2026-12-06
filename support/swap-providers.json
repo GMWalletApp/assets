@@ -6177,6 +6177,12 @@
       "url": ""
     },
     {
+      "id": "haystack-router",
+      "name": "Haystack Router",
+      "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/haystack-router/logo.webp",
+      "url": "https://hay.app/"
+    },
+    {
       "id": "hbarsuite",
       "name": "HbarSuite",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/hbarsuite/logo.webp",
@@ -8100,6 +8106,12 @@
       "id": "leadfi-leadbtc",
       "name": "LeadFi leadBTC",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/leadfi-leadbtc/logo.webp",
+      "url": ""
+    },
+    {
+      "id": "lean-amm",
+      "name": "Lean AMM",
+      "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/lean-amm/logo.webp",
       "url": ""
     },
     {
