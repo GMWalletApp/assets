@@ -3111,6 +3111,12 @@
       "url": ""
     },
     {
+      "id": "cloak-swap",
+      "name": "Cloak Swap",
+      "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/cloak-swap/logo.webp",
+      "url": ""
+    },
+    {
       "id": "clober-liquidity-vault",
       "name": "Clober Liquidity Vault",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/clober-liquidity-vault/logo.webp",
@@ -9633,6 +9639,12 @@
       "url": "https://nano-labs.io"
     },
     {
+      "id": "naos-trade",
+      "name": "Naos Trade",
+      "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/naos-trade/logo.webp",
+      "url": ""
+    },
+    {
       "id": "narwhalswap",
       "name": "Narwhalswap",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/narwhalswap/logo.webp",
@@ -13315,6 +13327,12 @@
       "name": "SpaceFi zkSync",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/spacefi-zksync/logo.webp",
       "url": "https://spacefi.io"
+    },
+    {
+      "id": "spaceswap",
+      "name": "SpaceSwap",
+      "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/spaceswap/logo.webp",
+      "url": ""
     },
     {
       "id": "sparkdex-v2",
