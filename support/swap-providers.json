@@ -8877,6 +8877,12 @@
       "url": "https://memeswap.fi"
     },
     {
+      "id": "memetics-finance",
+      "name": "Memetics Finance",
+      "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/memetics-finance/logo.webp",
+      "url": ""
+    },
+    {
       "id": "mento-v3",
       "name": "Mento V3",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/mento-v3/logo.webp",
@@ -10657,6 +10663,12 @@
       "name": "Pangea Swap",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/pangea-swap/logo.webp",
       "url": "https://pangeaswap.com"
+    },
+    {
+      "id": "pangolin-aggregator",
+      "name": "Pangolin Aggregator",
+      "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/pangolin-aggregator/logo.webp",
+      "url": "https://www.pangolin.exchange/swap"
     },
     {
       "id": "pangolin-v2",
@@ -14749,6 +14761,12 @@
       "name": "Textile FX",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/textile-fx/logo.webp",
       "url": "https://app.textilecredit.com"
+    },
+    {
+      "id": "tezex",
+      "name": "TEZEX",
+      "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/tezex/logo.webp",
+      "url": ""
     },
     {
       "id": "tfm",
