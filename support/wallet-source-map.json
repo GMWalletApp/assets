@@ -507,6 +507,9 @@
     "deneb": {
       "walletConnectId": "7f99d267a0c8ea3ad7c3d47cbdf7ca91c07a2470da0547cca16a98491db2d6e8"
     },
+    "dexapp-wallet": {
+      "walletConnectId": "05029d13052a7a204613c1edc3f09ec39877ed0b9fe649d5c692359b40c74435"
+    },
     "dexari": {
       "walletConnectId": "063c520962a445617ad3fc9ccb9744c81104dd11e34e3d61c6a6a42cc0a6beb3"
     },
@@ -990,6 +993,9 @@
     "kriptonio": {
       "walletConnectId": "50df7da345f84e5a79aaf617df5167335a4b6751626df2e8a38f07029b3dde7b"
     },
+    "kryptodian": {
+      "walletConnectId": "e870bd13aeaa68bd867bfd253c239b2854cd6e613b9fd5e82d1ed03d37b2a74a"
+    },
     "kryptogo-wallet": {
       "walletConnectId": "19418ecfd44963883e4d6abca1adeb2036f3b5ffb9bee0ec61f267a9641f878b"
     },
@@ -1252,6 +1258,9 @@
     "nof": {
       "walletConnectId": "f26de15901fa07f464e3be824e36e63bdc587d34f04654ad6cd3f0a018889fca"
     },
+    "noirwallet": {
+      "walletConnectId": "82935c159eb35d2123345eb77ee5f45c7a716f48a035891a5c5ff08fc13e72b6"
+    },
     "nonbank": {
       "walletConnectId": "dbe30fc296ccd75fbf5bc7157fcfe23d839c0cea83c4883ab9601677e0a9a738"
     },
@@ -1302,6 +1311,9 @@
     },
     "obvious-031f0187": {
       "walletConnectId": "031f0187049b7f96c6f039d1c9c8138ff7a17fd75d38b34350c7182232cc29aa"
+    },
+    "ohmywallet": {
+      "walletConnectId": "7a13189b6b56248ad4ebf5314b3c2fca52ecb250b69197578d48ad7e2d7d09d0"
     },
     "oisy": {
       "walletConnectId": "59968c4e5ef18efe3a287cb1206c41fd46d69589def8fd5c4990be92401fabcb"
@@ -1783,6 +1795,9 @@
     "tap-wallet": {
       "walletConnectId": "a92d512c649e87a5acba5885ac03f62662cff1f647c20a63833eb45a71a6f877"
     },
+    "tarsier-wallet": {
+      "walletConnectId": "efa7ea167c4d8bfe63fa2a3ca967f33d588a30b4ed5adc450b43422ddaec1f7f"
+    },
     "tastycrypto": {
       "walletConnectId": "e9a73053c7d8cf7f8eb732e3da6a8dfd3cc211ea4dc00e0274b9dec6e3316605"
     },
@@ -1794,6 +1809,12 @@
     },
     "temple-wallet-mobile": {
       "walletConnectId": "4d0813bfbcaf2e0645b5bef6fa06d08dc643effd6aaace0aa3faee481b5ea48a"
+    },
+    "thanks-coin-wallet": {
+      "walletConnectId": "df363295e15ffbd443e60d935828fb2702b97ae3e3ccdc6ec4c59e4f1ba50ef7"
+    },
+    "that": {
+      "walletConnectId": "804e03d769744e1c1befa96f6101c95a0987a01eb9fac380df38d195ae8e96c2"
     },
     "the-pulse-wallet": {
       "walletConnectId": "a2eb8a1c403a4440b2f578e9deb185b8e22cf4ec2a2a58441032b84b13aaab87"

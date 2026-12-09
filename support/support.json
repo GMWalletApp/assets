@@ -1044,6 +1044,11 @@
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/wallets/deneb/logo.png"
     },
     {
+      "id": "dexapp-wallet",
+      "name": "DEXAPP WALLET",
+      "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/wallets/dexapp-wallet/logo.png"
+    },
+    {
       "id": "dexari",
       "name": "Dexari",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/wallets/dexari/logo.png"
@@ -1839,6 +1844,11 @@
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/wallets/kriptonio/logo.png"
     },
     {
+      "id": "kryptodian",
+      "name": "Kryptodian",
+      "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/wallets/kryptodian/logo.png"
+    },
+    {
       "id": "kryptogo-wallet",
       "name": "KryptoGO Wallet",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/wallets/kryptogo-wallet/logo.png"
@@ -2274,6 +2284,11 @@
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/wallets/nof/logo.png"
     },
     {
+      "id": "noirwallet",
+      "name": "NoirWallet",
+      "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/wallets/noirwallet/logo.png"
+    },
+    {
       "id": "nonbank",
       "name": "NonBank",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/wallets/nonbank/logo.png"
@@ -2357,6 +2372,11 @@
       "id": "obvious-031f0187",
       "name": "Obvious",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/wallets/obvious-031f0187/logo.png"
+    },
+    {
+      "id": "ohmywallet",
+      "name": "OhMyWallet",
+      "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/wallets/ohmywallet/logo.png"
     },
     {
       "id": "oisy",
@@ -3149,6 +3169,11 @@
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/wallets/tap-wallet/logo.png"
     },
     {
+      "id": "tarsier-wallet",
+      "name": "Tarsier Wallet",
+      "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/wallets/tarsier-wallet/logo.png"
+    },
+    {
       "id": "tastycrypto",
       "name": "tastycrypto",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/wallets/tastycrypto/logo.png"
@@ -3167,6 +3192,16 @@
       "id": "temple-wallet-mobile",
       "name": "Temple Wallet Mobile",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/wallets/temple-wallet-mobile/logo.png"
+    },
+    {
+      "id": "thanks-coin-wallet",
+      "name": "Thanks Coin Wallet",
+      "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/wallets/thanks-coin-wallet/logo.png"
+    },
+    {
+      "id": "that",
+      "name": "THAT",
+      "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/wallets/that/logo.png"
     },
     {
       "id": "the-pulse-wallet",
