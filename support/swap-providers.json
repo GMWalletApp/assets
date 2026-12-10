@@ -330,7 +330,7 @@
       "id": "afi-swap",
       "name": "Afi Swap",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/afi-swap/logo.webp",
-      "url": "https://swap.afi.run/"
+      "url": ""
     },
     {
       "id": "afraswap",
@@ -2124,7 +2124,7 @@
       "id": "bmx-classic-amm",
       "name": "BMX Classic AMM",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/bmx-classic-amm/logo.webp",
-      "url": "https://www.bmx.trade/"
+      "url": ""
     },
     {
       "id": "bob-bridge",
@@ -3498,7 +3498,7 @@
       "id": "crosscurve",
       "name": "CrossCurve",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/crosscurve/logo.webp",
-      "url": "https://crosscurve.fi"
+      "url": ""
     },
     {
       "id": "croswap",
@@ -3930,7 +3930,7 @@
       "id": "deli-swap",
       "name": "Deli Swap",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/deli-swap/logo.webp",
-      "url": "https://deliswap.com/"
+      "url": ""
     },
     {
       "id": "deltadefi",
@@ -4482,7 +4482,7 @@
       "id": "dyson-finance",
       "name": "Dyson Finance",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/dyson-finance/logo.webp",
-      "url": "https://dyson.finance/"
+      "url": ""
     },
     {
       "id": "dystopia",
@@ -5478,7 +5478,7 @@
       "id": "full-sail",
       "name": "Full Sail",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/full-sail/logo.webp",
-      "url": "https://app.fullsail.finance"
+      "url": ""
     },
     {
       "id": "funbeast",
@@ -5844,13 +5844,13 @@
       "id": "goatswap-v2",
       "name": "GoatSwap V2",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/goatswap-v2/logo.webp",
-      "url": "https://goatswap.fi/"
+      "url": ""
     },
     {
       "id": "goatswap-v3",
       "name": "GoatSwap V3",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/goatswap-v3/logo.webp",
-      "url": "https://goatswap.fi/"
+      "url": ""
     },
     {
       "id": "goblins-amm",
@@ -6498,7 +6498,7 @@
       "id": "humble-defi",
       "name": "Humble Defi",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/humble-defi/logo.webp",
-      "url": "https://www.humble.sh"
+      "url": ""
     },
     {
       "id": "humidifi",
@@ -6948,7 +6948,7 @@
       "id": "inoswap",
       "name": "InoSwap",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/inoswap/logo.webp",
-      "url": "https://inoswap.org/"
+      "url": "https://inoswap.com/"
     },
     {
       "id": "inriswap",
@@ -8007,6 +8007,12 @@
       "url": ""
     },
     {
+      "id": "l2pass",
+      "name": "L2Pass",
+      "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/l2pass/logo.webp",
+      "url": ""
+    },
+    {
       "id": "l2x-pro",
       "name": "L2X.pro",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/l2x-pro/logo.webp",
@@ -8811,6 +8817,12 @@
       "url": "https://mayan.finance/"
     },
     {
+      "id": "mayaswap",
+      "name": "MayaSwap",
+      "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/mayaswap/logo.webp",
+      "url": ""
+    },
+    {
       "id": "mcdex",
       "name": "MCDEX",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/mcdex/logo.webp",
@@ -9510,13 +9522,13 @@
       "id": "mosaic-aggregator",
       "name": "Mosaic Aggregator",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/mosaic-aggregator/logo.webp",
-      "url": "https://mosaic.ag"
+      "url": ""
     },
     {
       "id": "mosaic-amm",
       "name": "Mosaic AMM",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/mosaic-amm/logo.webp",
-      "url": "https://mosaic.ag"
+      "url": ""
     },
     {
       "id": "motoswap-amm",
@@ -10662,7 +10674,7 @@
       "id": "pangea-swap",
       "name": "Pangea Swap",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/pangea-swap/logo.webp",
-      "url": "https://pangeaswap.com"
+      "url": ""
     },
     {
       "id": "pangolin-aggregator",
@@ -11034,13 +11046,13 @@
       "id": "picoswap-aggregator",
       "name": "PicoSwap Aggregator",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/picoswap-aggregator/logo.webp",
-      "url": "https://app.picoswap.xyz"
+      "url": ""
     },
     {
       "id": "picwe",
       "name": "PICWE",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/picwe/logo.webp",
-      "url": "https://www.picwe.org/en"
+      "url": ""
     },
     {
       "id": "pinkswap",
@@ -13458,13 +13470,13 @@
       "id": "spookyswap-v2",
       "name": "SpookySwap V2",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/spookyswap-v2/logo.webp",
-      "url": "https://spooky.fi/#/"
+      "url": ""
     },
     {
       "id": "spookyswap-v3",
       "name": "SpookySwap V3",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/spookyswap-v3/logo.webp",
-      "url": "https://spooky.fi"
+      "url": ""
     },
     {
       "id": "spoon-exchange",
@@ -16563,6 +16575,12 @@
       "url": ""
     },
     {
+      "id": "zaexa",
+      "name": "Zaexa",
+      "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/zaexa/logo.webp",
+      "url": ""
+    },
+    {
       "id": "zamm",
       "name": "ZAMM",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/zamm/logo.webp",
@@ -16626,7 +16644,7 @@
       "id": "zenlink-amm",
       "name": "Zenlink AMM",
       "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/support/swap-providers/zenlink-amm/logo.webp",
-      "url": "https://zenlink.pro"
+      "url": ""
     },
     {
       "id": "zenon-finance",
