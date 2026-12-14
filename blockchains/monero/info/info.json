@@ -1,0 +1,20 @@
+{
+  "name": "Monero",
+  "website": "https://www.getmonero.org/",
+  "description": "Monero is a private, decentralized cryptocurrency that keeps your finances confidential and secure.",
+  "explorer": "https://xmrchain.net/",
+  "symbol": "XMR",
+  "type": "coin",
+  "decimals": 12,
+  "status": "active",
+  "links": [
+    {
+      "name": "github",
+      "url": "https://github.com/monero-project/monero"
+    },
+    {
+      "name": "reddit",
+      "url": "https://reddit.com/r/Monero/"
+    }
+  ]
+}

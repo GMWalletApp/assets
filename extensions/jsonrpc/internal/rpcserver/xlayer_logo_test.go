@@ -26,6 +26,8 @@ func TestEnrichChainContextForcesXLayerLogo(t *testing.T) {
 		{name: "xlayer case and spaces", chain: " XLayer ", in: relayXLayerLogoURI, want: DefaultXLayerLogoURI},
 		{name: "ethereum keeps existing logo", chain: "ethereum", in: ethereumLogo, want: ethereumLogo},
 		{name: "polygon still forced", chain: "polygon", in: relayXLayerLogoURI, want: DefaultPolygonLogoURI},
+		{name: "monero forced to repo logo", chain: "monero", in: "", want: DefaultMoneroLogoURI},
+		{name: "monero case and spaces", chain: " Monero ", in: "https://cdn.example/blockchains/monero/info/logo.png", want: DefaultMoneroLogoURI},
 	}
 	for _, tt := range tests {
 		t.Run(tt.name, func(t *testing.T) {

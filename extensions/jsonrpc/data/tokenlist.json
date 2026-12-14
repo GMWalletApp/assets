@@ -1,6 +1,6 @@
 {
   "source": "trustwallet+coingecko",
-  "updatedAt": "2026-12-01T16:53:59Z",
+  "updatedAt": "2026-12-14T10:18:00Z",
   "tokens": [
     {
       "kind": "token",
@@ -133002,6 +133002,31 @@
         {
           "name": "coingecko",
           "url": "https://coingecko.com/en/coins/wrapped-steth"
+        }
+      ]
+    },
+    {
+      "kind": "native",
+      "chain": "monero",
+      "hot": false,
+      "is_top": true,
+      "address": "",
+      "assetId": "monero",
+      "type": "coin",
+      "name": "Monero",
+      "symbol": "XMR",
+      "decimals": 12,
+      "status": "active",
+      "logoURI": "https://raw.githubusercontent.com/GMWalletApp/assets/main/blockchains/monero/info/logo.png",
+      "logoExists": true,
+      "links": [
+        {
+          "name": "github",
+          "url": "https://github.com/monero-project/monero"
+        },
+        {
+          "name": "reddit",
+          "url": "https://reddit.com/r/Monero/"
         }
       ]
     },

@@ -899,6 +899,9 @@ func (s *ManagedListService) enrichChainContext(token ManagedToken) ManagedToken
 	if normalizeChain(token.Chain) == "pearl" {
 		token.ChainLogoURI = DefaultPearlLogoURI
 	}
+	if normalizeChain(token.Chain) == "monero" {
+		token.ChainLogoURI = DefaultMoneroLogoURI
+	}
 	info, err := s.store.GetChainInfo(token.Chain)
 	if err != nil {
 		return token
