@@ -437,6 +437,9 @@ func (s *Store) chainLogoURI(chain string) string {
 	if normalizeChain(chain) == "pearl" {
 		return DefaultPearlLogoURI
 	}
+	if normalizeChain(chain) == "monero" {
+		return DefaultMoneroLogoURI
+	}
 	return fmt.Sprintf("%s/blockchains/%s/info/logo.png", s.assetBaseURL, chain)
 }
 
@@ -763,6 +766,7 @@ var coinGeckoNativeChains = map[string][]string{
 	"kusama":            {"kusama"},
 	"litecoin":          {"litecoin"},
 	"matic-network":     {"polygon"},
+	"monero":            {"monero"},
 	"near":              {"near"},
 	"neo":               {"neo"},
 	"neutron-3":         {"neutron"},

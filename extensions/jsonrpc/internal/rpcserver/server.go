@@ -69,6 +69,7 @@ const (
 	DefaultPolygonLogoURI               = DefaultRepositoryStaticBaseURL + "/poly.svg"
 	DefaultXLayerLogoURI                = DefaultRepositoryAssetBaseURL + "/blockchains/xlayer/info/logo.png"
 	DefaultPearlLogoURI                 = DefaultRepositoryAssetBaseURL + "/blockchains/pearl/info/logo.png"
+	DefaultMoneroLogoURI                = DefaultRepositoryAssetBaseURL + "/blockchains/monero/info/logo.png"
 )
 
 type Server struct {
